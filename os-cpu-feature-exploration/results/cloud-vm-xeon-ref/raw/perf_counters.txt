@@ -1,0 +1,1 @@
+perf counters not collected: perf missing or hardware events not available (e.g. inside a VM).

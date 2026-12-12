@@ -1,0 +1,1 @@
+perf counters not collected: Windows (perf is Linux-only); OS statistics (page faults, QueryWorkingSetEx large-page flags, processor-number sampling) are recorded instead.

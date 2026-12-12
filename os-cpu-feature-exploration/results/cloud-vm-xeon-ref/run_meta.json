@@ -1,0 +1,34 @@
+{
+ "topology": {
+  "exp": "topo",
+  "ncpu": 2,
+  "core": [
+   0,
+   1
+  ],
+  "l3": [
+   0,
+   0
+  ],
+  "timer": "clock_gettime(CLOCK_MONOTONIC), resolution 1 ns",
+  "huge_status": "THP enabled=always [madvise] never; defrag=always defer defer+madvise [madvise] never"
+ },
+ "placements": {
+  "victim": 1,
+  "smt": null,
+  "same_l3": 0,
+  "other_l3": null
+ },
+ "rounds": 3,
+ "quick": false,
+ "started": "2026-12-12 00:54:53",
+ "clock_ghz": [
+  3.21089,
+  3.20404,
+  3.21443,
+  3.19726
+ ],
+ "perf": false,
+ "finished": "2026-12-12 01:05:59",
+ "duration_min": 11.1
+}

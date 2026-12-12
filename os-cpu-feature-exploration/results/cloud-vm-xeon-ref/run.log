@@ -1,0 +1,515 @@
+placements: {'victim': 1, 'smt': None, 'same_l3': 0, 'other_l3': None}
+perf counters: no
+[1/513] r0 stream     {"ws": 67108864, "pages": "2m"}                                        ok  elapsed 0.0 min, ~1.2 min left
+[2/513] r0 stream     {"ws": 67108864, "pages": "4k"}                                        ok  elapsed 0.0 min, ~0.8 min left
+[3/513] r0 chase_line {"ws": 196608, "pages": "2m"}                                          ok  elapsed 0.0 min, ~3.5 min left
+[4/513] r0 neighbor   {"victim": "alu", "hog": "spin", "where": "same_cpu"}                  ok  elapsed 0.0 min, ~4.9 min left
+[5/513] r0 chase_line {"ws": 24576, "pages": "2m"}                                           ok  elapsed 0.1 min, ~5.6 min left
+[6/513] r0 chase_line {"ws": 6291456, "pages": "4k"}                                         ok  elapsed 0.1 min, ~6.0 min left
+[7/513] r0 chase_line {"ws": 393216, "pages": "2m"}                                          ok  elapsed 0.1 min, ~6.4 min left
+[8/513] r0 chase_line {"ws": 100663296, "pages": "2m"}                                       ok  elapsed 0.1 min, ~7.3 min left
+[9/513] r0 chase_line {"ws": 98304, "pages": "4k"}                                           ok  elapsed 0.1 min, ~7.5 min left
+[10/513] r0 chase_line {"ws": 32768, "pages": "2m"}                                           ok  elapsed 0.2 min, ~7.7 min left
+[11/513] r0 chase_line {"ws": 6291456, "pages": "2m"}                                         ok  elapsed 0.2 min, ~7.7 min left
+[12/513] r0 chase_page {"ws": 3145728, "pages": "2m"}                                         ok  elapsed 0.2 min, ~7.8 min left
+[13/513] r0 chase_line {"ws": 1048576, "pages": "2m"}                                         ok  elapsed 0.2 min, ~7.9 min left
+[14/513] r0 chase_line {"ws": 4194304, "pages": "2m"}                                         ok  elapsed 0.2 min, ~8.0 min left
+[15/513] r0 sched      {"cond": "pinned_idle"}                                                ok  elapsed 0.3 min, ~9.1 min left
+[16/513] r0 pair       {"ws": 6291456, "pages": "2m", "where": "solo"}                        ok  elapsed 0.3 min, ~9.2 min left
+[17/513] r0 chase_page {"ws": 805306368, "pages": "4k"}                                       ok  elapsed 0.3 min, ~9.4 min left
+[18/513] r0 chase_line {"ws": 67108864, "pages": "4k"}                                        ok  elapsed 0.3 min, ~9.5 min left
+[19/513] r0 chase_line {"ws": 402653184, "pages": "2m"}                                       ok  elapsed 0.4 min, ~9.8 min left
+[20/513] r0 pitfall    {"ws": 16777216, "pages": "4k", "mode": "line"}                        ok  elapsed 0.4 min, ~9.8 min left
+[21/513] r0 chase_line {"ws": 12582912, "pages": "4k"}                                        ok  elapsed 0.4 min, ~9.6 min left
+[22/513] r0 chase_line {"ws": 196608, "pages": "4k"}                                          ok  elapsed 0.4 min, ~9.6 min left
+[23/513] r0 chase_line {"ws": 262144, "pages": "2m"}                                          ok  elapsed 0.4 min, ~9.5 min left
+[24/513] r0 pitfall    {"ws": 16777216, "pages": "4k", "mode": "gather"}                      ok  elapsed 0.5 min, ~9.4 min left
+[25/513] r0 pitfall    {"ws": 1073741824, "pages": "4k", "mode": "gather"}                    ok  elapsed 0.5 min, ~9.5 min left
+[26/513] r0 chase_page {"ws": 100663296, "pages": "2m"}                                       ok  elapsed 0.5 min, ~9.4 min left
+[27/513] r0 stream     {"ws": 268435456, "pages": "4k"}                                       ok  elapsed 0.5 min, ~9.2 min left
+[28/513] r0 chase_line {"ws": 393216, "pages": "4k"}                                          ok  elapsed 0.5 min, ~9.1 min left
+[29/513] r0 neighbor   {"victim": "chase", "hog": "spin", "where": "same_cpu"}                ok  elapsed 0.5 min, ~9.1 min left
+[30/513] r0 chase_line {"ws": 50331648, "pages": "2m"}                                        ok  elapsed 0.6 min, ~9.1 min left
+[31/513] r0 chase_line {"ws": 65536, "pages": "4k"}                                           ok  elapsed 0.6 min, ~9.1 min left
+[32/513] r0 chase_page {"ws": 805306368, "pages": "2m"}                                       ok  elapsed 0.6 min, ~9.1 min left
+[33/513] r0 chase_page {"ws": 100663296, "pages": "4k"}                                       ok  elapsed 0.6 min, ~9.1 min left
+[34/513] r0 chase_page {"ws": 98304, "pages": "2m"}                                           ok  elapsed 0.6 min, ~9.1 min left
+[35/513] r0 sched      {"cond": "unpinned_busy"}                                              ok  elapsed 0.7 min, ~9.5 min left
+[36/513] r0 chase_page {"ws": 67108864, "pages": "4k"}                                        ok  elapsed 0.7 min, ~9.4 min left
+[37/513] r0 chase_line {"ws": 4194304, "pages": "4k"}                                         ok  elapsed 0.7 min, ~9.4 min left
+[38/513] r0 chase_page {"ws": 12582912, "pages": "4k"}                                        ok  elapsed 0.7 min, ~9.4 min left
+[39/513] r0 pair       {"ws": 268435456, "pages": "4k", "where": "solo"}                      ok  elapsed 0.8 min, ~9.7 min left
+[40/513] r0 chase_line {"ws": 16384, "pages": "2m"}                                           ok  elapsed 0.8 min, ~9.6 min left
+[41/513] r0 chase_page {"ws": 12582912, "pages": "2m"}                                        ok  elapsed 0.8 min, ~9.6 min left
+[42/513] r0 chase_page {"ws": 268435456, "pages": "4k"}                                       ok  elapsed 0.9 min, ~9.5 min left
+[43/513] r0 stream     {"ws": 1073741824, "pages": "2m"}                                      ok  elapsed 0.9 min, ~9.5 min left
+[44/513] r0 chase_page {"ws": 50331648, "pages": "4k"}                                        ok  elapsed 0.9 min, ~9.4 min left
+[45/513] r0 pitfall    {"ws": 1073741824, "pages": "2m", "mode": "gather"}                    ok  elapsed 0.9 min, ~9.3 min left
+[46/513] r0 chase_page {"ws": 1048576, "pages": "2m"}                                         ok  elapsed 0.9 min, ~9.2 min left
+[47/513] r0 chase_page {"ws": 524288, "pages": "4k"}                                          ok  elapsed 0.9 min, ~9.2 min left
+[48/513] r0 chase_line {"ws": 134217728, "pages": "2m"}                                       ok  elapsed 1.0 min, ~9.3 min left
+[49/513] r0 stream     {"ws": 268435456, "pages": "2m"}                                       ok  elapsed 1.0 min, ~9.1 min left
+[50/513] r0 sched      {"cond": "pinned_busy"}                                                ok  elapsed 1.0 min, ~9.4 min left
+[51/513] r0 pitfall    {"ws": 268435456, "pages": "2m", "mode": "gather"}                     ok  elapsed 1.0 min, ~9.2 min left
+[52/513] r0 pair       {"ws": 268435456, "pages": "2m", "where": "same_l3"}                   ok  elapsed 1.1 min, ~9.5 min left
+[53/513] r0 neighbor   {"victim": "chase", "hog": "stream", "where": "same_cpu"}              ok  elapsed 1.1 min, ~9.4 min left
+[54/513] r0 chase_page {"ws": 4194304, "pages": "2m"}                                         ok  elapsed 1.1 min, ~9.4 min left
+[55/513] r0 chase_page {"ws": 134217728, "pages": "4k"}                                       ok  elapsed 1.1 min, ~9.3 min left
+[56/513] r0 chase_line {"ws": 3145728, "pages": "2m"}                                         ok  elapsed 1.1 min, ~9.3 min left
+[57/513] r0 pair       {"ws": 6291456, "pages": "4k", "where": "same_l3"}                     ok  elapsed 1.2 min, ~9.3 min left
+[58/513] r0 chase_line {"ws": 25165824, "pages": "2m"}                                        ok  elapsed 1.2 min, ~9.3 min left
+[59/513] r0 chase_page {"ws": 786432, "pages": "2m"}                                          ok  elapsed 1.2 min, ~9.2 min left
+[60/513] r0 chase_line {"ws": 2097152, "pages": "2m"}                                         ok  elapsed 1.2 min, ~9.2 min left
+[61/513] r0 pitfall    {"ws": 1073741824, "pages": "4k", "mode": "line"}                      ok  elapsed 1.3 min, ~9.4 min left
+[62/513] r0 pair       {"ws": 12582912, "pages": "4k", "where": "solo"}                       ok  elapsed 1.3 min, ~9.4 min left
+[63/513] r0 chase_page {"ws": 134217728, "pages": "2m"}                                       ok  elapsed 1.3 min, ~9.3 min left
+[64/513] r0 chase_page {"ws": 402653184, "pages": "2m"}                                       ok  elapsed 1.3 min, ~9.3 min left
+[65/513] r0 chase_line {"ws": 8388608, "pages": "2m"}                                         ok  elapsed 1.3 min, ~9.3 min left
+[66/513] r0 chase_page {"ws": 65536, "pages": "2m"}                                           ok  elapsed 1.4 min, ~9.2 min left
+[67/513] r0 chase_line {"ws": 524288, "pages": "2m"}                                          ok  elapsed 1.4 min, ~9.2 min left
+[68/513] r0 chase_page {"ws": 33554432, "pages": "4k"}                                        ok  elapsed 1.4 min, ~9.2 min left
+[69/513] r0 chase_page {"ws": 131072, "pages": "4k"}                                          ok  elapsed 1.4 min, ~9.1 min left
+[70/513] r0 chase_page {"ws": 1073741824, "pages": "2m"}                                      ok  elapsed 1.4 min, ~9.1 min left
+[71/513] r0 chase_page {"ws": 3145728, "pages": "4k"}                                         ok  elapsed 1.5 min, ~9.1 min left
+[72/513] r0 chase_page {"ws": 262144, "pages": "4k"}                                          ok  elapsed 1.5 min, ~9.0 min left
+[73/513] r0 pitfall    {"ws": 16777216, "pages": "2m", "mode": "gather"}                      ok  elapsed 1.5 min, ~9.0 min left
+[74/513] r0 sched      {"cond": "unpinned_idle"}                                              ok  elapsed 1.5 min, ~9.1 min left
+[75/513] r0 chase_line {"ws": 131072, "pages": "4k"}                                          ok  elapsed 1.6 min, ~9.1 min left
+[76/513] r0 chase_page {"ws": 201326592, "pages": "4k"}                                       ok  elapsed 1.6 min, ~9.0 min left
+[77/513] r0 chase_page {"ws": 8388608, "pages": "2m"}                                         ok  elapsed 1.6 min, ~9.0 min left
+[78/513] r0 chase_page {"ws": 268435456, "pages": "2m"}                                       ok  elapsed 1.6 min, ~8.9 min left
+[79/513] r0 chase_page {"ws": 393216, "pages": "4k"}                                          ok  elapsed 1.6 min, ~8.9 min left
+[80/513] r0 chase_line {"ws": 98304, "pages": "2m"}                                           ok  elapsed 1.6 min, ~8.8 min left
+[81/513] r0 chase_line {"ws": 50331648, "pages": "4k"}                                        ok  elapsed 1.7 min, ~8.8 min left
+[82/513] r0 chase_page {"ws": 1572864, "pages": "2m"}                                         ok  elapsed 1.7 min, ~8.8 min left
+[83/513] r0 chase_line {"ws": 1572864, "pages": "4k"}                                         ok  elapsed 1.7 min, ~8.7 min left
+[84/513] r0 pair       {"ws": 268435456, "pages": "4k", "where": "same_l3"}                   ok  elapsed 1.7 min, ~8.9 min left
+[85/513] r0 chase_page {"ws": 536870912, "pages": "2m"}                                       ok  elapsed 1.8 min, ~8.9 min left
+[86/513] r0 pair       {"ws": 268435456, "pages": "2m", "where": "solo"}                      ok  elapsed 1.8 min, ~9.0 min left
+[87/513] r0 pair       {"ws": 6291456, "pages": "4k", "where": "solo"}                        ok  elapsed 1.8 min, ~9.0 min left
+[88/513] r0 chase_line {"ws": 786432, "pages": "2m"}                                          ok  elapsed 1.8 min, ~8.9 min left
+[89/513] r0 chase_line {"ws": 268435456, "pages": "4k"}                                       ok  elapsed 1.9 min, ~9.0 min left
+[90/513] r0 chase_line {"ws": 402653184, "pages": "4k"}                                       ok  elapsed 1.9 min, ~9.1 min left
+[91/513] r0 chase_line {"ws": 16777216, "pages": "2m"}                                        ok  elapsed 2.0 min, ~9.1 min left
+[92/513] r0 chase_page {"ws": 33554432, "pages": "2m"}                                        ok  elapsed 2.0 min, ~9.0 min left
+[93/513] r0 chase_page {"ws": 6291456, "pages": "2m"}                                         ok  elapsed 2.0 min, ~9.0 min left
+[94/513] r0 chase_line {"ws": 32768, "pages": "4k"}                                           ok  elapsed 2.0 min, ~8.9 min left
+[95/513] r0 chase_line {"ws": 786432, "pages": "4k"}                                          ok  elapsed 2.0 min, ~8.9 min left
+[96/513] r0 pair       {"ws": 12582912, "pages": "2m", "where": "same_l3"}                    ok  elapsed 2.0 min, ~8.9 min left
+[97/513] r0 chase_line {"ws": 1073741824, "pages": "4k"}                                      ok  elapsed 2.1 min, ~9.0 min left
+[98/513] r0 neighbor   {"victim": "alu", "hog": "stream", "where": "same_cpu"}                ok  elapsed 2.1 min, ~9.0 min left
+[99/513] r0 chase_line {"ws": 268435456, "pages": "2m"}                                       ok  elapsed 2.2 min, ~9.0 min left
+[100/513] r0 chase_page {"ws": 131072, "pages": "2m"}                                          ok  elapsed 2.2 min, ~9.0 min left
+[101/513] r0 neighbor   {"victim": "chase", "hog": "spin", "where": "same_l3"}                 ok  elapsed 2.2 min, ~9.0 min left
+[102/513] r0 chase_line {"ws": 65536, "pages": "2m"}                                           ok  elapsed 2.2 min, ~8.9 min left
+[103/513] r0 pitfall    {"ws": 268435456, "pages": "4k", "mode": "gather"}                     ok  elapsed 2.2 min, ~8.9 min left
+[104/513] r0 chase_page {"ws": 1572864, "pages": "4k"}                                         ok  elapsed 2.3 min, ~8.9 min left
+[105/513] r0 chase_line {"ws": 49152, "pages": "4k"}                                           ok  elapsed 2.3 min, ~8.8 min left
+[106/513] r0 neighbor   {"victim": "chase", "hog": "none", "where": "none"}                    ok  elapsed 2.3 min, ~8.8 min left
+[107/513] r0 neighbor   {"victim": "alu", "hog": "none", "where": "none"}                      ok  elapsed 2.3 min, ~8.7 min left
+[108/513] r0 pair       {"ws": 12582912, "pages": "4k", "where": "same_l3"}                    ok  elapsed 2.3 min, ~8.7 min left
+[109/513] r0 chase_page {"ws": 4194304, "pages": "4k"}                                         ok  elapsed 2.3 min, ~8.7 min left
+[110/513] r0 chase_line {"ws": 16777216, "pages": "4k"}                                        ok  elapsed 2.4 min, ~8.6 min left
+[111/513] r0 chase_page {"ws": 1073741824, "pages": "4k"}                                      ok  elapsed 2.4 min, ~8.7 min left
+[112/513] r0 chase_page {"ws": 201326592, "pages": "2m"}                                       ok  elapsed 2.4 min, ~8.6 min left
+[113/513] r0 alloc      {"pages": "2m"}                                                        ok  elapsed 2.4 min, ~8.5 min left
+[114/513] r0 pitfall    {"ws": 16777216, "pages": "2m", "mode": "line"}                        ok  elapsed 2.4 min, ~8.5 min left
+[115/513] r0 chase_page {"ws": 524288, "pages": "2m"}                                          ok  elapsed 2.4 min, ~8.5 min left
+[116/513] r0 chase_line {"ws": 33554432, "pages": "4k"}                                        ok  elapsed 2.5 min, ~8.4 min left
+[117/513] r0 chase_line {"ws": 16384, "pages": "4k"}                                           ok  elapsed 2.5 min, ~8.4 min left
+[118/513] r0 pair       {"ws": 6291456, "pages": "2m", "where": "same_l3"}                     ok  elapsed 2.5 min, ~8.4 min left
+[119/513] r0 chase_line {"ws": 201326592, "pages": "2m"}                                       ok  elapsed 2.5 min, ~8.4 min left
+[120/513] r0 chase_page {"ws": 8388608, "pages": "4k"}                                         ok  elapsed 2.5 min, ~8.3 min left
+[121/513] r0 stream     {"ws": 1073741824, "pages": "4k"}                                      ok  elapsed 2.6 min, ~8.3 min left
+[122/513] r0 chase_page {"ws": 67108864, "pages": "2m"}                                        ok  elapsed 2.6 min, ~8.3 min left
+[123/513] r0 chase_page {"ws": 196608, "pages": "2m"}                                          ok  elapsed 2.6 min, ~8.3 min left
+[124/513] r0 chase_line {"ws": 2097152, "pages": "4k"}                                         ok  elapsed 2.6 min, ~8.2 min left
+[125/513] r0 pitfall    {"ws": 268435456, "pages": "4k", "mode": "line"}                       ok  elapsed 2.7 min, ~8.3 min left
+[126/513] r0 chase_line {"ws": 100663296, "pages": "4k"}                                       ok  elapsed 2.7 min, ~8.3 min left
+[127/513] r0 chase_page {"ws": 65536, "pages": "4k"}                                           ok  elapsed 2.7 min, ~8.2 min left
+[128/513] r0 chase_page {"ws": 2097152, "pages": "2m"}                                         ok  elapsed 2.7 min, ~8.2 min left
+[129/513] r0 chase_page {"ws": 98304, "pages": "4k"}                                           ok  elapsed 2.7 min, ~8.2 min left
+[130/513] r0 chase_line {"ws": 3145728, "pages": "4k"}                                         ok  elapsed 2.8 min, ~8.1 min left
+[131/513] r0 chase_page {"ws": 536870912, "pages": "4k"}                                       ok  elapsed 2.8 min, ~8.1 min left
+[132/513] r0 chase_page {"ws": 25165824, "pages": "4k"}                                        ok  elapsed 2.8 min, ~8.1 min left
+[133/513] r0 neighbor   {"victim": "alu", "hog": "spin", "where": "same_l3"}                   ok  elapsed 2.8 min, ~8.0 min left
+[134/513] r0 alloc      {"pages": "4k"}                                                        ok  elapsed 2.8 min, ~8.0 min left
+[135/513] r0 pingpong   {"a": 0, "b": 1}                                                       ok  elapsed 2.8 min, ~7.9 min left
+[136/513] r0 chase_line {"ws": 262144, "pages": "4k"}                                          ok  elapsed 2.8 min, ~7.9 min left
+[137/513] r0 chase_page {"ws": 402653184, "pages": "4k"}                                       ok  elapsed 2.9 min, ~7.9 min left
+[138/513] r0 chase_line {"ws": 134217728, "pages": "4k"}                                       ok  elapsed 2.9 min, ~7.9 min left
+[139/513] r0 chase_page {"ws": 16777216, "pages": "4k"}                                        ok  elapsed 2.9 min, ~7.9 min left
+[140/513] r0 chase_line {"ws": 1048576, "pages": "4k"}                                         ok  elapsed 2.9 min, ~7.8 min left
+[141/513] r0 chase_line {"ws": 536870912, "pages": "4k"}                                       ok  elapsed 3.0 min, ~7.9 min left
+[142/513] r0 chase_page {"ws": 50331648, "pages": "2m"}                                        ok  elapsed 3.0 min, ~7.8 min left
+[143/513] r0 chase_page {"ws": 786432, "pages": "4k"}                                          ok  elapsed 3.0 min, ~7.8 min left
+[144/513] r0 pair       {"ws": 12582912, "pages": "2m", "where": "solo"}                       ok  elapsed 3.0 min, ~7.8 min left
+[145/513] r0 chase_page {"ws": 25165824, "pages": "2m"}                                        ok  elapsed 3.1 min, ~7.7 min left
+[146/513] r0 neighbor   {"victim": "alu", "hog": "stream", "where": "same_l3"}                 ok  elapsed 3.1 min, ~7.7 min left
+[147/513] r0 pitfall    {"ws": 268435456, "pages": "2m", "mode": "line"}                       ok  elapsed 3.1 min, ~7.8 min left
+[148/513] r0 chase_line {"ws": 12582912, "pages": "2m"}                                        ok  elapsed 3.1 min, ~7.7 min left
+[149/513] r0 chase_line {"ws": 805306368, "pages": "2m"}                                       ok  elapsed 3.2 min, ~7.7 min left
+[150/513] r0 chase_line {"ws": 25165824, "pages": "4k"}                                        ok  elapsed 3.2 min, ~7.7 min left
+[151/513] r0 chase_page {"ws": 262144, "pages": "2m"}                                          ok  elapsed 3.2 min, ~7.7 min left
+[152/513] r0 neighbor   {"victim": "chase", "hog": "stream", "where": "same_l3"}               ok  elapsed 3.2 min, ~7.7 min left
+[153/513] r0 chase_line {"ws": 805306368, "pages": "4k"}                                       ok  elapsed 3.3 min, ~7.7 min left
+[154/513] r0 chase_line {"ws": 536870912, "pages": "2m"}                                       ok  elapsed 3.3 min, ~7.7 min left
+[155/513] r0 chase_page {"ws": 2097152, "pages": "4k"}                                         ok  elapsed 3.3 min, ~7.7 min left
+[156/513] r0 pitfall    {"ws": 1073741824, "pages": "2m", "mode": "line"}                      ok  elapsed 3.4 min, ~7.7 min left
+[157/513] r0 chase_page {"ws": 196608, "pages": "4k"}                                          ok  elapsed 3.4 min, ~7.7 min left
+[158/513] r0 chase_page {"ws": 393216, "pages": "2m"}                                          ok  elapsed 3.4 min, ~7.6 min left
+[159/513] r0 chase_line {"ws": 131072, "pages": "2m"}                                          ok  elapsed 3.4 min, ~7.6 min left
+[160/513] r0 chase_page {"ws": 6291456, "pages": "4k"}                                         ok  elapsed 3.4 min, ~7.6 min left
+[161/513] r0 chase_page {"ws": 1048576, "pages": "4k"}                                         ok  elapsed 3.5 min, ~7.5 min left
+[162/513] r0 chase_line {"ws": 8388608, "pages": "4k"}                                         ok  elapsed 3.5 min, ~7.5 min left
+[163/513] r0 chase_line {"ws": 67108864, "pages": "2m"}                                        ok  elapsed 3.5 min, ~7.5 min left
+[164/513] r0 chase_page {"ws": 16777216, "pages": "2m"}                                        ok  elapsed 3.5 min, ~7.5 min left
+[165/513] r0 chase_line {"ws": 201326592, "pages": "4k"}                                       ok  elapsed 3.5 min, ~7.5 min left
+[166/513] r0 chase_line {"ws": 1073741824, "pages": "2m"}                                      ok  elapsed 3.6 min, ~7.5 min left
+[167/513] r0 chase_line {"ws": 24576, "pages": "4k"}                                           ok  elapsed 3.6 min, ~7.5 min left
+[168/513] r0 chase_line {"ws": 49152, "pages": "2m"}                                           ok  elapsed 3.6 min, ~7.5 min left
+[169/513] r0 chase_line {"ws": 1572864, "pages": "2m"}                                         ok  elapsed 3.6 min, ~7.4 min left
+[170/513] r0 chase_line {"ws": 524288, "pages": "4k"}                                          ok  elapsed 3.7 min, ~7.4 min left
+[171/513] r0 chase_line {"ws": 33554432, "pages": "2m"}                                        ok  elapsed 3.7 min, ~7.4 min left
+[172/513] r1 chase_page {"ws": 131072, "pages": "2m"}                                          ok  elapsed 3.7 min, ~7.3 min left
+[173/513] r1 chase_line {"ws": 402653184, "pages": "4k"}                                       ok  elapsed 3.7 min, ~7.3 min left
+[174/513] r1 pingpong   {"a": 0, "b": 1}                                                       ok  elapsed 3.7 min, ~7.3 min left
+[175/513] r1 chase_line {"ws": 67108864, "pages": "4k"}                                        ok  elapsed 3.8 min, ~7.3 min left
+[176/513] r1 chase_line {"ws": 25165824, "pages": "4k"}                                        ok  elapsed 3.8 min, ~7.2 min left
+[177/513] r1 chase_line {"ws": 98304, "pages": "4k"}                                           ok  elapsed 3.8 min, ~7.2 min left
+[178/513] r1 chase_line {"ws": 1048576, "pages": "2m"}                                         ok  elapsed 3.8 min, ~7.2 min left
+[179/513] r1 chase_page {"ws": 536870912, "pages": "4k"}                                       ok  elapsed 3.8 min, ~7.2 min left
+[180/513] r1 chase_line {"ws": 268435456, "pages": "4k"}                                       ok  elapsed 3.9 min, ~7.2 min left
+[181/513] r1 chase_page {"ws": 12582912, "pages": "4k"}                                        ok  elapsed 3.9 min, ~7.2 min left
+[182/513] r1 chase_line {"ws": 786432, "pages": "4k"}                                          ok  elapsed 3.9 min, ~7.1 min left
+[183/513] r1 chase_page {"ws": 4194304, "pages": "2m"}                                         ok  elapsed 3.9 min, ~7.1 min left
+[184/513] r1 chase_page {"ws": 12582912, "pages": "2m"}                                        ok  elapsed 4.0 min, ~7.1 min left
+[185/513] r1 chase_page {"ws": 393216, "pages": "2m"}                                          ok  elapsed 4.0 min, ~7.1 min left
+[186/513] r1 chase_line {"ws": 32768, "pages": "4k"}                                           ok  elapsed 4.0 min, ~7.0 min left
+[187/513] r1 neighbor   {"victim": "chase", "hog": "stream", "where": "same_l3"}               ok  elapsed 4.0 min, ~7.0 min left
+[188/513] r1 chase_line {"ws": 536870912, "pages": "2m"}                                       ok  elapsed 4.1 min, ~7.0 min left
+[189/513] r1 chase_page {"ws": 100663296, "pages": "2m"}                                       ok  elapsed 4.1 min, ~7.0 min left
+[190/513] r1 pair       {"ws": 12582912, "pages": "2m", "where": "solo"}                       ok  elapsed 4.1 min, ~7.0 min left
+[191/513] r1 chase_page {"ws": 67108864, "pages": "2m"}                                        ok  elapsed 4.1 min, ~6.9 min left
+[192/513] r1 chase_line {"ws": 134217728, "pages": "2m"}                                       ok  elapsed 4.1 min, ~6.9 min left
+[193/513] r1 pitfall    {"ws": 1073741824, "pages": "2m", "mode": "line"}                      ok  elapsed 4.2 min, ~6.9 min left
+[194/513] r1 pitfall    {"ws": 268435456, "pages": "4k", "mode": "line"}                       ok  elapsed 4.2 min, ~7.0 min left
+[195/513] r1 chase_page {"ws": 6291456, "pages": "2m"}                                         ok  elapsed 4.2 min, ~6.9 min left
+[196/513] r1 chase_line {"ws": 2097152, "pages": "2m"}                                         ok  elapsed 4.3 min, ~6.9 min left
+[197/513] r1 chase_line {"ws": 3145728, "pages": "4k"}                                         ok  elapsed 4.3 min, ~6.9 min left
+[198/513] r1 chase_line {"ws": 4194304, "pages": "4k"}                                         ok  elapsed 4.3 min, ~6.8 min left
+[199/513] r1 chase_page {"ws": 3145728, "pages": "2m"}                                         ok  elapsed 4.3 min, ~6.8 min left
+[200/513] r1 chase_line {"ws": 12582912, "pages": "4k"}                                        ok  elapsed 4.3 min, ~6.8 min left
+[201/513] r1 pitfall    {"ws": 16777216, "pages": "2m", "mode": "gather"}                      ok  elapsed 4.3 min, ~6.7 min left
+[202/513] r1 chase_line {"ws": 33554432, "pages": "4k"}                                        ok  elapsed 4.4 min, ~6.7 min left
+[203/513] r1 chase_line {"ws": 131072, "pages": "4k"}                                          ok  elapsed 4.4 min, ~6.7 min left
+[204/513] r1 chase_page {"ws": 393216, "pages": "4k"}                                          ok  elapsed 4.4 min, ~6.7 min left
+[205/513] r1 chase_page {"ws": 268435456, "pages": "4k"}                                       ok  elapsed 4.4 min, ~6.6 min left
+[206/513] r1 alloc      {"pages": "4k"}                                                        ok  elapsed 4.4 min, ~6.6 min left
+[207/513] r1 chase_line {"ws": 4194304, "pages": "2m"}                                         ok  elapsed 4.4 min, ~6.6 min left
+[208/513] r1 chase_line {"ws": 201326592, "pages": "2m"}                                       ok  elapsed 4.5 min, ~6.6 min left
+[209/513] r1 pair       {"ws": 12582912, "pages": "4k", "where": "solo"}                       ok  elapsed 4.5 min, ~6.6 min left
+[210/513] r1 chase_line {"ws": 402653184, "pages": "2m"}                                       ok  elapsed 4.5 min, ~6.6 min left
+[211/513] r1 chase_line {"ws": 524288, "pages": "2m"}                                          ok  elapsed 4.5 min, ~6.5 min left
+[212/513] r1 chase_line {"ws": 16384, "pages": "2m"}                                           ok  elapsed 4.6 min, ~6.5 min left
+[213/513] r1 pitfall    {"ws": 16777216, "pages": "2m", "mode": "line"}                        ok  elapsed 4.6 min, ~6.5 min left
+[214/513] r1 chase_page {"ws": 25165824, "pages": "4k"}                                        ok  elapsed 4.6 min, ~6.4 min left
+[215/513] r1 chase_line {"ws": 98304, "pages": "2m"}                                           ok  elapsed 4.6 min, ~6.4 min left
+[216/513] r1 chase_line {"ws": 33554432, "pages": "2m"}                                        ok  elapsed 4.6 min, ~6.4 min left
+[217/513] r1 chase_page {"ws": 6291456, "pages": "4k"}                                         ok  elapsed 4.7 min, ~6.3 min left
+[218/513] r1 stream     {"ws": 1073741824, "pages": "4k"}                                      ok  elapsed 4.7 min, ~6.3 min left
+[219/513] r1 chase_line {"ws": 786432, "pages": "2m"}                                          ok  elapsed 4.7 min, ~6.3 min left
+[220/513] r1 chase_line {"ws": 805306368, "pages": "2m"}                                       ok  elapsed 4.7 min, ~6.3 min left
+[221/513] r1 pitfall    {"ws": 16777216, "pages": "4k", "mode": "gather"}                      ok  elapsed 4.7 min, ~6.3 min left
+[222/513] r1 chase_page {"ws": 786432, "pages": "2m"}                                          ok  elapsed 4.8 min, ~6.2 min left
+[223/513] r1 chase_line {"ws": 196608, "pages": "2m"}                                          ok  elapsed 4.8 min, ~6.2 min left
+[224/513] r1 chase_page {"ws": 1073741824, "pages": "2m"}                                      ok  elapsed 4.8 min, ~6.2 min left
+[225/513] r1 chase_line {"ws": 25165824, "pages": "2m"}                                        ok  elapsed 4.8 min, ~6.2 min left
+[226/513] r1 chase_page {"ws": 98304, "pages": "4k"}                                           ok  elapsed 4.8 min, ~6.2 min left
+[227/513] r1 chase_page {"ws": 98304, "pages": "2m"}                                           ok  elapsed 4.9 min, ~6.1 min left
+[228/513] r1 chase_line {"ws": 16777216, "pages": "2m"}                                        ok  elapsed 4.9 min, ~6.1 min left
+[229/513] r1 chase_page {"ws": 134217728, "pages": "4k"}                                       ok  elapsed 4.9 min, ~6.1 min left
+[230/513] r1 stream     {"ws": 67108864, "pages": "4k"}                                        ok  elapsed 4.9 min, ~6.0 min left
+[231/513] r1 chase_page {"ws": 201326592, "pages": "2m"}                                       ok  elapsed 4.9 min, ~6.0 min left
+[232/513] r1 chase_page {"ws": 2097152, "pages": "4k"}                                         ok  elapsed 4.9 min, ~6.0 min left
+[233/513] r1 neighbor   {"victim": "chase", "hog": "none", "where": "none"}                    ok  elapsed 5.0 min, ~6.0 min left
+[234/513] r1 chase_page {"ws": 262144, "pages": "4k"}                                          ok  elapsed 5.0 min, ~5.9 min left
+[235/513] r1 stream     {"ws": 268435456, "pages": "2m"}                                       ok  elapsed 5.0 min, ~5.9 min left
+[236/513] r1 chase_page {"ws": 100663296, "pages": "4k"}                                       ok  elapsed 5.0 min, ~5.9 min left
+[237/513] r1 chase_page {"ws": 402653184, "pages": "2m"}                                       ok  elapsed 5.0 min, ~5.8 min left
+[238/513] r1 chase_page {"ws": 8388608, "pages": "2m"}                                         ok  elapsed 5.0 min, ~5.8 min left
+[239/513] r1 pair       {"ws": 6291456, "pages": "4k", "where": "solo"}                        ok  elapsed 5.1 min, ~5.8 min left
+[240/513] r1 chase_line {"ws": 49152, "pages": "2m"}                                           ok  elapsed 5.1 min, ~5.8 min left
+[241/513] r1 chase_page {"ws": 1073741824, "pages": "4k"}                                      ok  elapsed 5.1 min, ~5.8 min left
+[242/513] r1 chase_line {"ws": 6291456, "pages": "4k"}                                         ok  elapsed 5.1 min, ~5.7 min left
+[243/513] r1 chase_page {"ws": 3145728, "pages": "4k"}                                         ok  elapsed 5.1 min, ~5.7 min left
+[244/513] r1 chase_page {"ws": 1572864, "pages": "2m"}                                         ok  elapsed 5.2 min, ~5.7 min left
+[245/513] r1 chase_line {"ws": 65536, "pages": "2m"}                                           ok  elapsed 5.2 min, ~5.7 min left
+[246/513] r1 chase_line {"ws": 100663296, "pages": "4k"}                                       ok  elapsed 5.2 min, ~5.6 min left
+[247/513] r1 chase_page {"ws": 262144, "pages": "2m"}                                          ok  elapsed 5.2 min, ~5.6 min left
+[248/513] r1 chase_page {"ws": 25165824, "pages": "2m"}                                        ok  elapsed 5.2 min, ~5.6 min left
+[249/513] r1 neighbor   {"victim": "chase", "hog": "stream", "where": "same_cpu"}              ok  elapsed 5.3 min, ~5.6 min left
+[250/513] r1 sched      {"cond": "pinned_busy"}                                                ok  elapsed 5.3 min, ~5.6 min left
+[251/513] r1 chase_line {"ws": 1073741824, "pages": "2m"}                                      ok  elapsed 5.3 min, ~5.6 min left
+[252/513] r1 chase_line {"ws": 8388608, "pages": "2m"}                                         ok  elapsed 5.4 min, ~5.6 min left
+[253/513] r1 chase_page {"ws": 201326592, "pages": "4k"}                                       ok  elapsed 5.4 min, ~5.5 min left
+[254/513] r1 pair       {"ws": 6291456, "pages": "4k", "where": "same_l3"}                     ok  elapsed 5.4 min, ~5.5 min left
+[255/513] r1 chase_page {"ws": 8388608, "pages": "4k"}                                         ok  elapsed 5.4 min, ~5.5 min left
+[256/513] r1 chase_line {"ws": 268435456, "pages": "2m"}                                       ok  elapsed 5.5 min, ~5.5 min left
+[257/513] r1 chase_line {"ws": 1572864, "pages": "4k"}                                         ok  elapsed 5.5 min, ~5.5 min left
+[258/513] r1 neighbor   {"victim": "alu", "hog": "stream", "where": "same_cpu"}                ok  elapsed 5.5 min, ~5.4 min left
+[259/513] r1 pitfall    {"ws": 1073741824, "pages": "2m", "mode": "gather"}                    ok  elapsed 5.5 min, ~5.4 min left
+[260/513] r1 chase_page {"ws": 33554432, "pages": "2m"}                                        ok  elapsed 5.5 min, ~5.4 min left
+[261/513] r1 chase_page {"ws": 805306368, "pages": "2m"}                                       ok  elapsed 5.5 min, ~5.4 min left
+[262/513] r1 pitfall    {"ws": 268435456, "pages": "4k", "mode": "gather"}                     ok  elapsed 5.6 min, ~5.3 min left
+[263/513] r1 chase_page {"ws": 16777216, "pages": "2m"}                                        ok  elapsed 5.6 min, ~5.3 min left
+[264/513] r1 pair       {"ws": 268435456, "pages": "2m", "where": "same_l3"}                   ok  elapsed 5.6 min, ~5.3 min left
+[265/513] r1 chase_line {"ws": 49152, "pages": "4k"}                                           ok  elapsed 5.6 min, ~5.3 min left
+[266/513] r1 chase_line {"ws": 24576, "pages": "4k"}                                           ok  elapsed 5.7 min, ~5.3 min left
+[267/513] r1 pitfall    {"ws": 16777216, "pages": "4k", "mode": "line"}                        ok  elapsed 5.7 min, ~5.2 min left
+[268/513] r1 chase_page {"ws": 65536, "pages": "2m"}                                           ok  elapsed 5.7 min, ~5.2 min left
+[269/513] r1 chase_page {"ws": 1572864, "pages": "4k"}                                         ok  elapsed 5.7 min, ~5.2 min left
+[270/513] r1 pair       {"ws": 12582912, "pages": "2m", "where": "same_l3"}                    ok  elapsed 5.7 min, ~5.2 min left
+[271/513] r1 pitfall    {"ws": 1073741824, "pages": "4k", "mode": "gather"}                    ok  elapsed 5.8 min, ~5.2 min left
+[272/513] r1 chase_line {"ws": 131072, "pages": "2m"}                                          ok  elapsed 5.8 min, ~5.1 min left
+[273/513] r1 neighbor   {"victim": "alu", "hog": "spin", "where": "same_cpu"}                  ok  elapsed 5.8 min, ~5.1 min left
+[274/513] r1 chase_page {"ws": 4194304, "pages": "4k"}                                         ok  elapsed 5.8 min, ~5.1 min left
+[275/513] r1 chase_line {"ws": 805306368, "pages": "4k"}                                       ok  elapsed 5.9 min, ~5.1 min left
+[276/513] r1 chase_page {"ws": 805306368, "pages": "4k"}                                       ok  elapsed 5.9 min, ~5.1 min left
+[277/513] r1 chase_page {"ws": 33554432, "pages": "4k"}                                        ok  elapsed 5.9 min, ~5.0 min left
+[278/513] r1 chase_line {"ws": 2097152, "pages": "4k"}                                         ok  elapsed 5.9 min, ~5.0 min left
+[279/513] r1 sched      {"cond": "pinned_idle"}                                                ok  elapsed 6.0 min, ~5.0 min left
+[280/513] r1 pair       {"ws": 268435456, "pages": "4k", "where": "solo"}                      ok  elapsed 6.0 min, ~5.0 min left
+[281/513] r1 neighbor   {"victim": "alu", "hog": "stream", "where": "same_l3"}                 ok  elapsed 6.0 min, ~5.0 min left
+[282/513] r1 chase_page {"ws": 196608, "pages": "2m"}                                          ok  elapsed 6.1 min, ~5.0 min left
+[283/513] r1 chase_page {"ws": 2097152, "pages": "2m"}                                         ok  elapsed 6.1 min, ~4.9 min left
+[284/513] r1 chase_page {"ws": 50331648, "pages": "4k"}                                        ok  elapsed 6.1 min, ~4.9 min left
+[285/513] r1 chase_line {"ws": 536870912, "pages": "4k"}                                       ok  elapsed 6.1 min, ~4.9 min left
+[286/513] r1 chase_line {"ws": 24576, "pages": "2m"}                                           ok  elapsed 6.2 min, ~4.9 min left
+[287/513] r1 sched      {"cond": "unpinned_busy"}                                              ok  elapsed 6.2 min, ~4.9 min left
+[288/513] r1 chase_line {"ws": 12582912, "pages": "2m"}                                        ok  elapsed 6.2 min, ~4.9 min left
+[289/513] r1 pair       {"ws": 268435456, "pages": "4k", "where": "same_l3"}                   ok  elapsed 6.3 min, ~4.9 min left
+[290/513] r1 chase_page {"ws": 786432, "pages": "4k"}                                          ok  elapsed 6.3 min, ~4.8 min left
+[291/513] r1 chase_line {"ws": 1073741824, "pages": "4k"}                                      ok  elapsed 6.3 min, ~4.8 min left
+[292/513] r1 pitfall    {"ws": 268435456, "pages": "2m", "mode": "line"}                       ok  elapsed 6.4 min, ~4.8 min left
+[293/513] r1 stream     {"ws": 1073741824, "pages": "2m"}                                      ok  elapsed 6.4 min, ~4.8 min left
+[294/513] r1 chase_page {"ws": 402653184, "pages": "4k"}                                       ok  elapsed 6.4 min, ~4.8 min left
+[295/513] r1 chase_line {"ws": 1048576, "pages": "4k"}                                         ok  elapsed 6.4 min, ~4.8 min left
+[296/513] r1 chase_line {"ws": 100663296, "pages": "2m"}                                       ok  elapsed 6.5 min, ~4.7 min left
+[297/513] r1 chase_page {"ws": 1048576, "pages": "4k"}                                         ok  elapsed 6.5 min, ~4.7 min left
+[298/513] r1 chase_page {"ws": 67108864, "pages": "4k"}                                        ok  elapsed 6.5 min, ~4.7 min left
+[299/513] r1 chase_line {"ws": 16777216, "pages": "4k"}                                        ok  elapsed 6.5 min, ~4.7 min left
+[300/513] r1 chase_page {"ws": 196608, "pages": "4k"}                                          ok  elapsed 6.5 min, ~4.6 min left
+[301/513] r1 pitfall    {"ws": 1073741824, "pages": "4k", "mode": "line"}                      ok  elapsed 6.6 min, ~4.6 min left
+[302/513] r1 chase_line {"ws": 50331648, "pages": "2m"}                                        ok  elapsed 6.6 min, ~4.6 min left
+[303/513] r1 neighbor   {"victim": "alu", "hog": "none", "where": "none"}                      ok  elapsed 6.6 min, ~4.6 min left
+[304/513] r1 chase_page {"ws": 524288, "pages": "4k"}                                          ok  elapsed 6.6 min, ~4.6 min left
+[305/513] r1 chase_line {"ws": 393216, "pages": "4k"}                                          ok  elapsed 6.7 min, ~4.5 min left
+[306/513] r1 alloc      {"pages": "2m"}                                                        ok  elapsed 6.7 min, ~4.5 min left
+[307/513] r1 neighbor   {"victim": "chase", "hog": "spin", "where": "same_l3"}                 ok  elapsed 6.7 min, ~4.5 min left
+[308/513] r1 pair       {"ws": 6291456, "pages": "2m", "where": "solo"}                        ok  elapsed 6.7 min, ~4.5 min left
+[309/513] r1 chase_line {"ws": 201326592, "pages": "4k"}                                       ok  elapsed 6.7 min, ~4.5 min left
+[310/513] r1 chase_line {"ws": 32768, "pages": "2m"}                                           ok  elapsed 6.8 min, ~4.4 min left
+[311/513] r1 stream     {"ws": 268435456, "pages": "4k"}                                       ok  elapsed 6.8 min, ~4.4 min left
+[312/513] r1 chase_line {"ws": 196608, "pages": "4k"}                                          ok  elapsed 6.8 min, ~4.4 min left
+[313/513] r1 chase_line {"ws": 1572864, "pages": "2m"}                                         ok  elapsed 6.8 min, ~4.3 min left
+[314/513] r1 chase_page {"ws": 50331648, "pages": "2m"}                                        ok  elapsed 6.8 min, ~4.3 min left
+[315/513] r1 chase_line {"ws": 65536, "pages": "4k"}                                           ok  elapsed 6.8 min, ~4.3 min left
+[316/513] r1 chase_line {"ws": 67108864, "pages": "2m"}                                        ok  elapsed 6.9 min, ~4.3 min left
+[317/513] r1 chase_page {"ws": 16777216, "pages": "4k"}                                        ok  elapsed 6.9 min, ~4.3 min left
+[318/513] r1 stream     {"ws": 67108864, "pages": "2m"}                                        ok  elapsed 6.9 min, ~4.2 min left
+[319/513] r1 chase_line {"ws": 8388608, "pages": "4k"}                                         ok  elapsed 6.9 min, ~4.2 min left
+[320/513] r1 pair       {"ws": 12582912, "pages": "4k", "where": "same_l3"}                    ok  elapsed 6.9 min, ~4.2 min left
+[321/513] r1 chase_line {"ws": 524288, "pages": "4k"}                                          ok  elapsed 6.9 min, ~4.1 min left
+[322/513] r1 pair       {"ws": 6291456, "pages": "2m", "where": "same_l3"}                     ok  elapsed 7.0 min, ~4.1 min left
+[323/513] r1 neighbor   {"victim": "alu", "hog": "spin", "where": "same_l3"}                   ok  elapsed 7.0 min, ~4.1 min left
+[324/513] r1 chase_line {"ws": 50331648, "pages": "4k"}                                        ok  elapsed 7.0 min, ~4.1 min left
+[325/513] r1 chase_page {"ws": 1048576, "pages": "2m"}                                         ok  elapsed 7.0 min, ~4.1 min left
+[326/513] r1 chase_page {"ws": 65536, "pages": "4k"}                                           ok  elapsed 7.0 min, ~4.0 min left
+[327/513] r1 chase_page {"ws": 524288, "pages": "2m"}                                          ok  elapsed 7.0 min, ~4.0 min left
+[328/513] r1 neighbor   {"victim": "chase", "hog": "spin", "where": "same_cpu"}                ok  elapsed 7.1 min, ~4.0 min left
+[329/513] r1 sched      {"cond": "unpinned_idle"}                                              ok  elapsed 7.1 min, ~4.0 min left
+[330/513] r1 pitfall    {"ws": 268435456, "pages": "2m", "mode": "gather"}                     ok  elapsed 7.1 min, ~4.0 min left
+[331/513] r1 pair       {"ws": 268435456, "pages": "2m", "where": "solo"}                      ok  elapsed 7.2 min, ~3.9 min left
+[332/513] r1 chase_page {"ws": 536870912, "pages": "2m"}                                       ok  elapsed 7.2 min, ~3.9 min left
+[333/513] r1 chase_line {"ws": 3145728, "pages": "2m"}                                         ok  elapsed 7.2 min, ~3.9 min left
+[334/513] r1 chase_page {"ws": 268435456, "pages": "2m"}                                       ok  elapsed 7.2 min, ~3.9 min left
+[335/513] r1 chase_line {"ws": 262144, "pages": "2m"}                                          ok  elapsed 7.3 min, ~3.9 min left
+[336/513] r1 chase_line {"ws": 6291456, "pages": "2m"}                                         ok  elapsed 7.3 min, ~3.8 min left
+[337/513] r1 chase_line {"ws": 134217728, "pages": "4k"}                                       ok  elapsed 7.3 min, ~3.8 min left
+[338/513] r1 chase_line {"ws": 393216, "pages": "2m"}                                          ok  elapsed 7.3 min, ~3.8 min left
+[339/513] r1 chase_page {"ws": 134217728, "pages": "2m"}                                       ok  elapsed 7.3 min, ~3.8 min left
+[340/513] r1 chase_line {"ws": 262144, "pages": "4k"}                                          ok  elapsed 7.4 min, ~3.7 min left
+[341/513] r1 chase_page {"ws": 131072, "pages": "4k"}                                          ok  elapsed 7.4 min, ~3.7 min left
+[342/513] r1 chase_line {"ws": 16384, "pages": "4k"}                                           ok  elapsed 7.4 min, ~3.7 min left
+[343/513] r2 chase_page {"ws": 3145728, "pages": "2m"}                                         ok  elapsed 7.4 min, ~3.7 min left
+[344/513] r2 sched      {"cond": "pinned_busy"}                                                ok  elapsed 7.5 min, ~3.7 min left
+[345/513] r2 chase_line {"ws": 1572864, "pages": "4k"}                                         ok  elapsed 7.5 min, ~3.6 min left
+[346/513] r2 chase_page {"ws": 100663296, "pages": "4k"}                                       ok  elapsed 7.5 min, ~3.6 min left
+[347/513] r2 chase_page {"ws": 3145728, "pages": "4k"}                                         ok  elapsed 7.5 min, ~3.6 min left
+[348/513] r2 chase_page {"ws": 805306368, "pages": "2m"}                                       ok  elapsed 7.5 min, ~3.6 min left
+[349/513] r2 pair       {"ws": 6291456, "pages": "2m", "where": "same_l3"}                     ok  elapsed 7.6 min, ~3.6 min left
+[350/513] r2 chase_line {"ws": 805306368, "pages": "4k"}                                       ok  elapsed 7.6 min, ~3.5 min left
+[351/513] r2 stream     {"ws": 268435456, "pages": "4k"}                                       ok  elapsed 7.6 min, ~3.5 min left
+[352/513] r2 chase_page {"ws": 98304, "pages": "4k"}                                           ok  elapsed 7.6 min, ~3.5 min left
+[353/513] r2 pitfall    {"ws": 268435456, "pages": "4k", "mode": "gather"}                     ok  elapsed 7.6 min, ~3.5 min left
+[354/513] r2 chase_page {"ws": 131072, "pages": "2m"}                                          ok  elapsed 7.7 min, ~3.4 min left
+[355/513] r2 pitfall    {"ws": 16777216, "pages": "4k", "mode": "line"}                        ok  elapsed 7.7 min, ~3.4 min left
+[356/513] r2 chase_line {"ws": 4194304, "pages": "4k"}                                         ok  elapsed 7.7 min, ~3.4 min left
+[357/513] r2 chase_line {"ws": 50331648, "pages": "2m"}                                        ok  elapsed 7.7 min, ~3.4 min left
+[358/513] r2 chase_line {"ws": 134217728, "pages": "2m"}                                       ok  elapsed 7.7 min, ~3.4 min left
+[359/513] r2 chase_page {"ws": 16777216, "pages": "2m"}                                        ok  elapsed 7.8 min, ~3.3 min left
+[360/513] r2 chase_page {"ws": 1048576, "pages": "2m"}                                         ok  elapsed 7.8 min, ~3.3 min left
+[361/513] r2 pitfall    {"ws": 268435456, "pages": "2m", "mode": "line"}                       ok  elapsed 7.8 min, ~3.3 min left
+[362/513] r2 pingpong   {"a": 0, "b": 1}                                                       ok  elapsed 7.8 min, ~3.3 min left
+[363/513] r2 chase_line {"ws": 131072, "pages": "2m"}                                          ok  elapsed 7.8 min, ~3.2 min left
+[364/513] r2 chase_line {"ws": 2097152, "pages": "2m"}                                         ok  elapsed 7.9 min, ~3.2 min left
+[365/513] r2 chase_page {"ws": 393216, "pages": "2m"}                                          ok  elapsed 7.9 min, ~3.2 min left
+[366/513] r2 chase_page {"ws": 201326592, "pages": "2m"}                                       ok  elapsed 7.9 min, ~3.2 min left
+[367/513] r2 neighbor   {"victim": "chase", "hog": "spin", "where": "same_l3"}                 ok  elapsed 7.9 min, ~3.1 min left
+[368/513] r2 chase_page {"ws": 1572864, "pages": "2m"}                                         ok  elapsed 7.9 min, ~3.1 min left
+[369/513] r2 chase_page {"ws": 16777216, "pages": "4k"}                                        ok  elapsed 7.9 min, ~3.1 min left
+[370/513] r2 chase_line {"ws": 536870912, "pages": "4k"}                                       ok  elapsed 8.0 min, ~3.1 min left
+[371/513] r2 chase_line {"ws": 24576, "pages": "2m"}                                           ok  elapsed 8.0 min, ~3.1 min left
+[372/513] r2 chase_line {"ws": 8388608, "pages": "2m"}                                         ok  elapsed 8.0 min, ~3.0 min left
+[373/513] r2 chase_page {"ws": 786432, "pages": "2m"}                                          ok  elapsed 8.0 min, ~3.0 min left
+[374/513] r2 pitfall    {"ws": 1073741824, "pages": "4k", "mode": "gather"}                    ok  elapsed 8.1 min, ~3.0 min left
+[375/513] r2 chase_line {"ws": 1073741824, "pages": "4k"}                                      ok  elapsed 8.1 min, ~3.0 min left
+[376/513] r2 pitfall    {"ws": 1073741824, "pages": "4k", "mode": "line"}                      ok  elapsed 8.2 min, ~3.0 min left
+[377/513] r2 chase_line {"ws": 402653184, "pages": "2m"}                                       ok  elapsed 8.2 min, ~3.0 min left
+[378/513] r2 chase_page {"ws": 8388608, "pages": "4k"}                                         ok  elapsed 8.2 min, ~2.9 min left
+[379/513] r2 chase_page {"ws": 805306368, "pages": "4k"}                                       ok  elapsed 8.2 min, ~2.9 min left
+[380/513] r2 pitfall    {"ws": 268435456, "pages": "4k", "mode": "line"}                       ok  elapsed 8.3 min, ~2.9 min left
+[381/513] r2 chase_line {"ws": 16384, "pages": "4k"}                                           ok  elapsed 8.3 min, ~2.9 min left
+[382/513] r2 chase_line {"ws": 196608, "pages": "2m"}                                          ok  elapsed 8.3 min, ~2.9 min left
+[383/513] r2 chase_page {"ws": 268435456, "pages": "4k"}                                       ok  elapsed 8.3 min, ~2.8 min left
+[384/513] r2 pair       {"ws": 268435456, "pages": "4k", "where": "solo"}                      ok  elapsed 8.4 min, ~2.8 min left
+[385/513] r2 chase_line {"ws": 100663296, "pages": "4k"}                                       ok  elapsed 8.4 min, ~2.8 min left
+[386/513] r2 chase_line {"ws": 24576, "pages": "4k"}                                           ok  elapsed 8.4 min, ~2.8 min left
+[387/513] r2 chase_page {"ws": 33554432, "pages": "2m"}                                        ok  elapsed 8.5 min, ~2.8 min left
+[388/513] r2 chase_line {"ws": 1048576, "pages": "4k"}                                         ok  elapsed 8.5 min, ~2.7 min left
+[389/513] r2 chase_line {"ws": 393216, "pages": "4k"}                                          ok  elapsed 8.5 min, ~2.7 min left
+[390/513] r2 chase_line {"ws": 16384, "pages": "2m"}                                           ok  elapsed 8.5 min, ~2.7 min left
+[391/513] r2 chase_line {"ws": 805306368, "pages": "2m"}                                       ok  elapsed 8.5 min, ~2.7 min left
+[392/513] r2 neighbor   {"victim": "alu", "hog": "spin", "where": "same_cpu"}                  ok  elapsed 8.6 min, ~2.6 min left
+[393/513] r2 chase_page {"ws": 1073741824, "pages": "4k"}                                      ok  elapsed 8.6 min, ~2.6 min left
+[394/513] r2 chase_page {"ws": 4194304, "pages": "2m"}                                         ok  elapsed 8.6 min, ~2.6 min left
+[395/513] r2 chase_page {"ws": 196608, "pages": "4k"}                                          ok  elapsed 8.6 min, ~2.6 min left
+[396/513] r2 chase_line {"ws": 33554432, "pages": "4k"}                                        ok  elapsed 8.6 min, ~2.6 min left
+[397/513] r2 chase_page {"ws": 2097152, "pages": "4k"}                                         ok  elapsed 8.7 min, ~2.5 min left
+[398/513] r2 chase_page {"ws": 262144, "pages": "4k"}                                          ok  elapsed 8.7 min, ~2.5 min left
+[399/513] r2 pitfall    {"ws": 16777216, "pages": "2m", "mode": "gather"}                      ok  elapsed 8.7 min, ~2.5 min left
+[400/513] r2 chase_line {"ws": 6291456, "pages": "2m"}                                         ok  elapsed 8.7 min, ~2.5 min left
+[401/513] r2 chase_line {"ws": 32768, "pages": "2m"}                                           ok  elapsed 8.7 min, ~2.4 min left
+[402/513] r2 chase_line {"ws": 262144, "pages": "2m"}                                          ok  elapsed 8.7 min, ~2.4 min left
+[403/513] r2 chase_line {"ws": 98304, "pages": "2m"}                                           ok  elapsed 8.8 min, ~2.4 min left
+[404/513] r2 chase_line {"ws": 50331648, "pages": "4k"}                                        ok  elapsed 8.8 min, ~2.4 min left
+[405/513] r2 chase_line {"ws": 201326592, "pages": "2m"}                                       ok  elapsed 8.8 min, ~2.4 min left
+[406/513] r2 chase_page {"ws": 33554432, "pages": "4k"}                                        ok  elapsed 8.8 min, ~2.3 min left
+[407/513] r2 chase_line {"ws": 1048576, "pages": "2m"}                                         ok  elapsed 8.9 min, ~2.3 min left
+[408/513] r2 chase_line {"ws": 268435456, "pages": "2m"}                                       ok  elapsed 8.9 min, ~2.3 min left
+[409/513] r2 chase_page {"ws": 25165824, "pages": "4k"}                                        ok  elapsed 8.9 min, ~2.3 min left
+[410/513] r2 chase_line {"ws": 402653184, "pages": "4k"}                                       ok  elapsed 9.0 min, ~2.3 min left
+[411/513] r2 chase_page {"ws": 98304, "pages": "2m"}                                           ok  elapsed 9.0 min, ~2.2 min left
+[412/513] r2 neighbor   {"victim": "alu", "hog": "spin", "where": "same_l3"}                   ok  elapsed 9.0 min, ~2.2 min left
+[413/513] r2 chase_line {"ws": 201326592, "pages": "4k"}                                       ok  elapsed 9.0 min, ~2.2 min left
+[414/513] r2 chase_page {"ws": 65536, "pages": "4k"}                                           ok  elapsed 9.0 min, ~2.2 min left
+[415/513] r2 pair       {"ws": 12582912, "pages": "4k", "where": "solo"}                       ok  elapsed 9.1 min, ~2.1 min left
+[416/513] r2 chase_page {"ws": 402653184, "pages": "2m"}                                       ok  elapsed 9.1 min, ~2.1 min left
+[417/513] r2 chase_page {"ws": 393216, "pages": "4k"}                                          ok  elapsed 9.1 min, ~2.1 min left
+[418/513] r2 chase_line {"ws": 268435456, "pages": "4k"}                                       ok  elapsed 9.2 min, ~2.1 min left
+[419/513] r2 chase_page {"ws": 402653184, "pages": "4k"}                                       ok  elapsed 9.2 min, ~2.1 min left
+[420/513] r2 chase_line {"ws": 16777216, "pages": "4k"}                                        ok  elapsed 9.2 min, ~2.0 min left
+[421/513] r2 pair       {"ws": 268435456, "pages": "2m", "where": "same_l3"}                   ok  elapsed 9.2 min, ~2.0 min left
+[422/513] r2 chase_page {"ws": 65536, "pages": "2m"}                                           ok  elapsed 9.3 min, ~2.0 min left
+[423/513] r2 chase_line {"ws": 65536, "pages": "4k"}                                           ok  elapsed 9.3 min, ~2.0 min left
+[424/513] r2 chase_page {"ws": 786432, "pages": "4k"}                                          ok  elapsed 9.3 min, ~1.9 min left
+[425/513] r2 stream     {"ws": 67108864, "pages": "4k"}                                        ok  elapsed 9.3 min, ~1.9 min left
+[426/513] r2 chase_line {"ws": 25165824, "pages": "2m"}                                        ok  elapsed 9.3 min, ~1.9 min left
+[427/513] r2 chase_page {"ws": 67108864, "pages": "4k"}                                        ok  elapsed 9.3 min, ~1.9 min left
+[428/513] r2 chase_line {"ws": 49152, "pages": "2m"}                                           ok  elapsed 9.3 min, ~1.9 min left
+[429/513] r2 chase_page {"ws": 25165824, "pages": "2m"}                                        ok  elapsed 9.4 min, ~1.8 min left
+[430/513] r2 pair       {"ws": 12582912, "pages": "2m", "where": "same_l3"}                    ok  elapsed 9.4 min, ~1.8 min left
+[431/513] r2 chase_page {"ws": 1073741824, "pages": "2m"}                                      ok  elapsed 9.4 min, ~1.8 min left
+[432/513] r2 chase_page {"ws": 4194304, "pages": "4k"}                                         ok  elapsed 9.4 min, ~1.8 min left
+[433/513] r2 chase_page {"ws": 131072, "pages": "4k"}                                          ok  elapsed 9.4 min, ~1.7 min left
+[434/513] r2 pitfall    {"ws": 16777216, "pages": "4k", "mode": "gather"}                      ok  elapsed 9.5 min, ~1.7 min left
+[435/513] r2 chase_page {"ws": 536870912, "pages": "2m"}                                       ok  elapsed 9.5 min, ~1.7 min left
+[436/513] r2 pitfall    {"ws": 1073741824, "pages": "2m", "mode": "gather"}                    ok  elapsed 9.5 min, ~1.7 min left
+[437/513] r2 chase_line {"ws": 2097152, "pages": "4k"}                                         ok  elapsed 9.5 min, ~1.7 min left
+[438/513] r2 chase_page {"ws": 67108864, "pages": "2m"}                                        ok  elapsed 9.5 min, ~1.6 min left
+[439/513] r2 chase_line {"ws": 786432, "pages": "2m"}                                          ok  elapsed 9.5 min, ~1.6 min left
+[440/513] r2 neighbor   {"victim": "alu", "hog": "none", "where": "none"}                      ok  elapsed 9.6 min, ~1.6 min left
+[441/513] r2 chase_line {"ws": 3145728, "pages": "4k"}                                         ok  elapsed 9.6 min, ~1.6 min left
+[442/513] r2 pair       {"ws": 6291456, "pages": "2m", "where": "solo"}                        ok  elapsed 9.6 min, ~1.5 min left
+[443/513] r2 sched      {"cond": "pinned_idle"}                                                ok  elapsed 9.7 min, ~1.5 min left
+[444/513] r2 chase_page {"ws": 50331648, "pages": "2m"}                                        ok  elapsed 9.7 min, ~1.5 min left
+[445/513] r2 sched      {"cond": "unpinned_busy"}                                              ok  elapsed 9.7 min, ~1.5 min left
+[446/513] r2 chase_line {"ws": 393216, "pages": "2m"}                                          ok  elapsed 9.7 min, ~1.5 min left
+[447/513] r2 chase_line {"ws": 65536, "pages": "2m"}                                           ok  elapsed 9.8 min, ~1.4 min left
+[448/513] r2 pitfall    {"ws": 1073741824, "pages": "2m", "mode": "line"}                      ok  elapsed 9.8 min, ~1.4 min left
+[449/513] r2 chase_line {"ws": 786432, "pages": "4k"}                                          ok  elapsed 9.8 min, ~1.4 min left
+[450/513] r2 stream     {"ws": 268435456, "pages": "2m"}                                       ok  elapsed 9.8 min, ~1.4 min left
+[451/513] r2 neighbor   {"victim": "alu", "hog": "stream", "where": "same_cpu"}                ok  elapsed 9.8 min, ~1.4 min left
+[452/513] r2 stream     {"ws": 1073741824, "pages": "2m"}                                      ok  elapsed 9.9 min, ~1.3 min left
+[453/513] r2 chase_line {"ws": 12582912, "pages": "4k"}                                        ok  elapsed 9.9 min, ~1.3 min left
+[454/513] r2 chase_page {"ws": 12582912, "pages": "4k"}                                        ok  elapsed 9.9 min, ~1.3 min left
+[455/513] r2 neighbor   {"victim": "chase", "hog": "none", "where": "none"}                    ok  elapsed 9.9 min, ~1.3 min left
+[456/513] r2 pitfall    {"ws": 16777216, "pages": "2m", "mode": "line"}                        ok  elapsed 9.9 min, ~1.2 min left
+[457/513] r2 neighbor   {"victim": "chase", "hog": "stream", "where": "same_cpu"}              ok  elapsed 9.9 min, ~1.2 min left
+[458/513] r2 chase_page {"ws": 524288, "pages": "4k"}                                          ok  elapsed 10.0 min, ~1.2 min left
+[459/513] r2 chase_line {"ws": 524288, "pages": "2m"}                                          ok  elapsed 10.0 min, ~1.2 min left
+[460/513] r2 pair       {"ws": 268435456, "pages": "2m", "where": "solo"}                      ok  elapsed 10.0 min, ~1.2 min left
+[461/513] r2 pitfall    {"ws": 268435456, "pages": "2m", "mode": "gather"}                     ok  elapsed 10.0 min, ~1.1 min left
+[462/513] r2 chase_line {"ws": 536870912, "pages": "2m"}                                       ok  elapsed 10.1 min, ~1.1 min left
+[463/513] r2 neighbor   {"victim": "alu", "hog": "stream", "where": "same_l3"}                 ok  elapsed 10.1 min, ~1.1 min left
+[464/513] r2 chase_page {"ws": 262144, "pages": "2m"}                                          ok  elapsed 10.1 min, ~1.1 min left
+[465/513] r2 chase_page {"ws": 12582912, "pages": "2m"}                                        ok  elapsed 10.1 min, ~1.0 min left
+[466/513] r2 chase_page {"ws": 134217728, "pages": "4k"}                                       ok  elapsed 10.1 min, ~1.0 min left
+[467/513] r2 chase_line {"ws": 3145728, "pages": "2m"}                                         ok  elapsed 10.2 min, ~1.0 min left
+[468/513] r2 chase_line {"ws": 4194304, "pages": "2m"}                                         ok  elapsed 10.2 min, ~1.0 min left
+[469/513] r2 chase_page {"ws": 50331648, "pages": "4k"}                                        ok  elapsed 10.2 min, ~1.0 min left
+[470/513] r2 chase_line {"ws": 131072, "pages": "4k"}                                          ok  elapsed 10.2 min, ~0.9 min left
+[471/513] r2 chase_page {"ws": 524288, "pages": "2m"}                                          ok  elapsed 10.2 min, ~0.9 min left
+[472/513] r2 chase_page {"ws": 100663296, "pages": "2m"}                                       ok  elapsed 10.2 min, ~0.9 min left
+[473/513] r2 chase_line {"ws": 12582912, "pages": "2m"}                                        ok  elapsed 10.3 min, ~0.9 min left
+[474/513] r2 chase_line {"ws": 67108864, "pages": "4k"}                                        ok  elapsed 10.3 min, ~0.8 min left
+[475/513] r2 alloc      {"pages": "4k"}                                                        ok  elapsed 10.3 min, ~0.8 min left
+[476/513] r2 chase_line {"ws": 1572864, "pages": "2m"}                                         ok  elapsed 10.3 min, ~0.8 min left
+[477/513] r2 chase_line {"ws": 32768, "pages": "4k"}                                           ok  elapsed 10.3 min, ~0.8 min left
+[478/513] r2 chase_line {"ws": 196608, "pages": "4k"}                                          ok  elapsed 10.4 min, ~0.8 min left
+[479/513] r2 chase_line {"ws": 33554432, "pages": "2m"}                                        ok  elapsed 10.4 min, ~0.7 min left
+[480/513] r2 chase_line {"ws": 524288, "pages": "4k"}                                          ok  elapsed 10.4 min, ~0.7 min left
+[481/513] r2 chase_line {"ws": 49152, "pages": "4k"}                                           ok  elapsed 10.4 min, ~0.7 min left
+[482/513] r2 chase_page {"ws": 536870912, "pages": "4k"}                                       ok  elapsed 10.4 min, ~0.7 min left
+[483/513] r2 chase_line {"ws": 100663296, "pages": "2m"}                                       ok  elapsed 10.5 min, ~0.6 min left
+[484/513] r2 chase_page {"ws": 8388608, "pages": "2m"}                                         ok  elapsed 10.5 min, ~0.6 min left
+[485/513] r2 chase_line {"ws": 98304, "pages": "4k"}                                           ok  elapsed 10.5 min, ~0.6 min left
+[486/513] r2 pair       {"ws": 12582912, "pages": "4k", "where": "same_l3"}                    ok  elapsed 10.5 min, ~0.6 min left
+[487/513] r2 chase_line {"ws": 1073741824, "pages": "2m"}                                      ok  elapsed 10.6 min, ~0.6 min left
+[488/513] r2 stream     {"ws": 1073741824, "pages": "4k"}                                      ok  elapsed 10.6 min, ~0.5 min left
+[489/513] r2 chase_line {"ws": 134217728, "pages": "4k"}                                       ok  elapsed 10.6 min, ~0.5 min left
+[490/513] r2 pair       {"ws": 12582912, "pages": "2m", "where": "solo"}                       ok  elapsed 10.6 min, ~0.5 min left
+[491/513] r2 chase_page {"ws": 134217728, "pages": "2m"}                                       ok  elapsed 10.6 min, ~0.5 min left
+[492/513] r2 chase_page {"ws": 268435456, "pages": "2m"}                                       ok  elapsed 10.7 min, ~0.5 min left
+[493/513] r2 neighbor   {"victim": "chase", "hog": "spin", "where": "same_cpu"}                ok  elapsed 10.7 min, ~0.4 min left
+[494/513] r2 pair       {"ws": 268435456, "pages": "4k", "where": "same_l3"}                   ok  elapsed 10.7 min, ~0.4 min left
+[495/513] r2 neighbor   {"victim": "chase", "hog": "stream", "where": "same_l3"}               ok  elapsed 10.8 min, ~0.4 min left
+[496/513] r2 chase_page {"ws": 1572864, "pages": "4k"}                                         ok  elapsed 10.8 min, ~0.4 min left
+[497/513] r2 chase_page {"ws": 6291456, "pages": "4k"}                                         ok  elapsed 10.8 min, ~0.3 min left
+[498/513] r2 sched      {"cond": "unpinned_idle"}                                              ok  elapsed 10.8 min, ~0.3 min left
+[499/513] r2 chase_page {"ws": 2097152, "pages": "2m"}                                         ok  elapsed 10.9 min, ~0.3 min left
+[500/513] r2 chase_line {"ws": 67108864, "pages": "2m"}                                        ok  elapsed 10.9 min, ~0.3 min left
+[501/513] r2 chase_line {"ws": 262144, "pages": "4k"}                                          ok  elapsed 10.9 min, ~0.3 min left
+[502/513] r2 pair       {"ws": 6291456, "pages": "4k", "where": "solo"}                        ok  elapsed 10.9 min, ~0.2 min left
+[503/513] r2 stream     {"ws": 67108864, "pages": "2m"}                                        ok  elapsed 10.9 min, ~0.2 min left
+[504/513] r2 pair       {"ws": 6291456, "pages": "4k", "where": "same_l3"}                     ok  elapsed 10.9 min, ~0.2 min left
+[505/513] r2 chase_line {"ws": 6291456, "pages": "4k"}                                         ok  elapsed 11.0 min, ~0.2 min left
+[506/513] r2 chase_page {"ws": 196608, "pages": "2m"}                                          ok  elapsed 11.0 min, ~0.2 min left
+[507/513] r2 chase_page {"ws": 201326592, "pages": "4k"}                                       ok  elapsed 11.0 min, ~0.1 min left
+[508/513] r2 chase_line {"ws": 8388608, "pages": "4k"}                                         ok  elapsed 11.0 min, ~0.1 min left
+[509/513] r2 chase_line {"ws": 25165824, "pages": "4k"}                                        ok  elapsed 11.0 min, ~0.1 min left
+[510/513] r2 chase_page {"ws": 1048576, "pages": "4k"}                                         ok  elapsed 11.1 min, ~0.1 min left
+[511/513] r2 chase_line {"ws": 16777216, "pages": "2m"}                                        ok  elapsed 11.1 min, ~0.0 min left
+[512/513] r2 alloc      {"pages": "2m"}                                                        ok  elapsed 11.1 min, ~0.0 min left
+[513/513] r2 chase_page {"ws": 6291456, "pages": "2m"}                                         ok  elapsed 11.1 min, ~0.0 min left

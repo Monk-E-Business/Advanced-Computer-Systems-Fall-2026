@@ -1,0 +1,74 @@
+{
+ "platform": "Windows-11-10.0.26200-SP0",
+ "python": "3.14.7",
+ "msystem": "UCRT64",
+ "logical_cpus": 12,
+ "physical_cores": 6,
+ "smt_active": true,
+ "l3_groups": 2,
+ "topology": {
+  "core": [
+   0,
+   0,
+   1,
+   1,
+   2,
+   2,
+   3,
+   3,
+   4,
+   4,
+   5,
+   5
+  ],
+  "l3": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "placements": {
+  "victim": 2,
+  "smt": 3,
+  "same_l3": 4,
+  "other_l3": 6
+ },
+ "timer": "QueryPerformanceCounter, resolution 100.0 ns",
+ "huge_page_status": "SeLockMemoryPrivilege enabled; GetLargePageMinimum=2097152",
+ "hugecheck": {
+  "exp": "hugecheck",
+  "status": "SeLockMemoryPrivilege enabled; GetLargePageMinimum=2097152",
+  "alloc_ok": true,
+  "note": "VirtualAlloc MEM_LARGE_PAGES",
+  "huge_frac": 1,
+  "usable": true
+ },
+ "clock_ghz_victim_cpu": 4.02682,
+ "perf": "not available on Windows (perf is Linux-only); OS statistics used instead",
+ "compiler": "CXX=g++\ng++.exe (Rev4, Built by MSYS2 project) 16.2.0\nflags=-std=c++17 -O2 -g -Wall -Wextra -fno-tree-vectorize -fno-tree-slp-vectorize -static -lpsapi\n",
+ "priority": "HIGH_PRIORITY_CLASS (Windows); default nice (Linux)",
+ "cpu": "AMD Ryzen 5 3600 6-Core Processor              ",
+ "cores": 6,
+ "logical": 12,
+ "max_mhz": 3593,
+ "l2_kb": 3072,
+ "l3_kb": 32768,
+ "os": "Microsoft Windows 11 Pro",
+ "build": "26200",
+ "ram_gb": 31.9,
+ "hypervisor_present": true,
+ "vbs": "running",
+ "vbs_services_running": [
+  0
+ ],
+ "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+}

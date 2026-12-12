@@ -1,0 +1,31 @@
+platform: Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39
+python: 3.13.18
+msystem: None
+logical_cpus: 2
+physical_cores: 2
+smt_active: False
+l3_groups: 1
+topology: {'core': [0, 1], 'l3': [0, 0]}
+placements: {'victim': 1, 'smt': None, 'same_l3': 0, 'other_l3': None}
+timer: clock_gettime(CLOCK_MONOTONIC), resolution 1 ns
+huge_page_status: THP enabled=always [madvise] never; defrag=always defer defer+madvise [madvise] never
+hugecheck: {'exp': 'hugecheck', 'status': 'THP enabled=always [madvise] never; defrag=always defer defer+madvise [madvise] never', 'alloc_ok': True, 'note': 'mmap + madvise(MADV_HUGEPAGE) (THP)', 'huge_frac': 1, 'usable': True}
+clock_ghz_victim_cpu: 3.22421
+perf: perf not installed
+compiler: CXX=g++
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+flags=-std=c++17 -O2 -g -Wall -Wextra -fno-tree-vectorize -fno-tree-slp-vectorize -pthread
+
+priority: HIGH_PRIORITY_CLASS (Windows); default nice (Linux)
+cpu: Intel(R) Xeon(R) Processor @ 2.10GHz
+governor: n/a (no cpufreq: VM or fixed)
+boost: None
+smt_control: notsupported
+thp_enabled: always [madvise] never
+thp_defrag: always defer defer+madvise [madvise] never
+hugetlb_pages: 0
+perf_event_paranoid: 2
+numa: NUMA node(s):                            1
+NUMA node0 CPU(s):                       0,1
+hypervisor: yes
+mem_total: 8216168 kB

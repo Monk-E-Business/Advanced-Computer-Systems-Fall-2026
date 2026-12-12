@@ -1,0 +1,3 @@
+{"exp": "pingpong", "round": 0, "a": 0, "b": 1, "rc": 0, "result": {"exp": "pingpong", "a": 0, "b": 1, "pinned": true, "counter_ok": true, "ns": [113.135, 112.345, 118.429, 117.852, 130.19]}}
+{"exp": "pingpong", "round": 1, "a": 0, "b": 1, "rc": 0, "result": {"exp": "pingpong", "a": 0, "b": 1, "pinned": true, "counter_ok": true, "ns": [73.7247, 93.3044, 93.1174, 92.2233, 94.1217]}}
+{"exp": "pingpong", "round": 2, "a": 0, "b": 1, "rc": 0, "result": {"exp": "pingpong", "a": 0, "b": 1, "pinned": true, "counter_ok": true, "ns": [105.052, 93.024, 88.3299, 88.7751, 115.678]}}

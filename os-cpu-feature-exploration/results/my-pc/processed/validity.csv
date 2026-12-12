@@ -1,0 +1,9 @@
+check,result,pass
+jobs completed,768/768,True
+2 MiB runs backed by huge pages (huge_frac ≥ 0.9),279/279 (min 1.000),True
+4 KiB runs have no huge pages (huge_frac = 0),279/279,True
+pointer chains verified as one full cycle,"432 pass, 0 fail, 48 too large to walk",True
+affinity calls succeeded,768/768,True
+pinned threads ended on their CPU,372/372,True
+ping-pong: no lost updates,198/198,True
+stream checksums,18/18,True

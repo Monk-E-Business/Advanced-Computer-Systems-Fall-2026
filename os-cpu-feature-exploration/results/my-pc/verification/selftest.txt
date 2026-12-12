@@ -1,0 +1,42 @@
+# self-test  (Sat Dec 12 03:03:43 EST 2026)
+PASS sattolo single cycle n=2
+PASS sattolo single cycle n=3
+PASS sattolo single cycle n=7
+PASS sattolo single cycle n=64
+PASS sattolo single cycle n=1000
+PASS sattolo single cycle n=65537
+PASS sattolo single cycle n=1048576
+PASS chain line mode 4k  nodes=131072
+PASS chain page mode 4k  nodes=2048
+PASS chain line mode 2m  nodes=131072
+PASS chain page mode 2m  nodes=2048
+PASS 4 KiB buffer has no huge pages  huge_frac=0.000000
+PASS 2 MiB buffer is backed by huge pages  huge_frac=1.000000
+PASS stream checksum
+PASS pin to CPU 0  mismatched samples=0
+PASS pin to CPU 1  mismatched samples=0
+PASS pin to CPU 2  mismatched samples=0
+PASS pin to CPU 3  mismatched samples=0
+PASS pin to CPU 4  mismatched samples=0
+PASS pin to CPU 5  mismatched samples=0
+PASS pin to CPU 6  mismatched samples=0
+PASS pin to CPU 7  mismatched samples=0
+PASS pin to CPU 8  mismatched samples=0
+PASS pin to CPU 9  mismatched samples=0
+PASS pin to CPU 10  mismatched samples=0
+PASS pin to CPU 11  mismatched samples=0
+PASS topology consistent  12 CPUs, 6 cores
+PASS ping-pong counter  one-way 43.762500 ns
+PASS timer monotonic  QueryPerformanceCounter, resolution 100.0 ns
+{"exp":"selftest","pass":29,"fail":0}
+
+# invariant checks on short runs
+PASS chase line 4k: chain is one full cycle
+PASS chase page 4k: chain is one full cycle
+PASS stream 4k checksum
+PASS chase line 2m: chain is one full cycle
+PASS chase page 2m: chain is one full cycle
+PASS stream 2m checksum
+PASS pair: both chains verified
+PASS pair: threads stayed on their CPUs
+ALL CHECKS PASSED

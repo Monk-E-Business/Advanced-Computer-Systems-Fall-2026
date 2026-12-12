@@ -1,0 +1,54 @@
+{
+ "topology": {
+  "exp": "topo",
+  "ncpu": 12,
+  "core": [
+   0,
+   0,
+   1,
+   1,
+   2,
+   2,
+   3,
+   3,
+   4,
+   4,
+   5,
+   5
+  ],
+  "l3": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "timer": "QueryPerformanceCounter, resolution 100.0 ns",
+  "huge_status": "SeLockMemoryPrivilege enabled; GetLargePageMinimum=2097152"
+ },
+ "placements": {
+  "victim": 2,
+  "smt": 3,
+  "same_l3": 4,
+  "other_l3": 6
+ },
+ "rounds": 3,
+ "quick": false,
+ "started": "2026-12-12 03:03:50",
+ "clock_ghz": [
+  3.95722,
+  4.03161,
+  4.02071,
+  4.04469
+ ],
+ "perf": false,
+ "finished": "2026-12-12 03:16:02",
+ "duration_min": 12.2
+}
